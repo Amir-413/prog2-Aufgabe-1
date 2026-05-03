@@ -11,3 +11,5 @@ Schließlich erreichte Markus einen versteckten Raum im Dungeon, in dem ein myst
 Erfrischt und gestärkt machte sich Markus auf den Weg, um die letzte Etappe seiner Quest zu erfüllen. Er kämpfte gegen eine Horde von untoten Kreaturen und bestand Prüfungen, die kaum ein anderer Held überlebt hätte.
 
 Am Ende des Ganges bemerkte Markus eine alte steinerne Tür, auf der ein verblasstes Symbol des Amuletts eingraviert war.
+
+Als Markus die Tür öffnete, fiel schwaches grünes Licht auf den Boden und enthüllte Spuren, die tiefer in den Dungeon führten.
